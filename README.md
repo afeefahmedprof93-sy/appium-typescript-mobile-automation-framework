@@ -1,5 +1,20 @@
 # Appium TypeScript Mobile Automation Framework
 
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-Mobile_Automation-662D91?style=for-the-badge&logo=appium&logoColor=white)
+![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Allure Report](https://img.shields.io/badge/Allure-Report-orange?style=for-the-badge)
+![CI/CD](https://img.shields.io/badge/CI/CD-Automated-success?style=for-the-badge)
+![Cross Platform](https://img.shields.io/badge/Cross--Platform-Testing-blue?style=for-the-badge)
+![Automation Testing](https://img.shields.io/badge/Automation-Testing-red?style=for-the-badge)
+
+
 An Android automation framework built with Appium 2, WebdriverIO, TypeScript, Mocha, and Allure reporting. The suite targets the official WebdriverIO native demo app, so it can be cloned and run without access to a private mobile app.
 
 ## Tech Stack
@@ -11,6 +26,14 @@ An Android automation framework built with Appium 2, WebdriverIO, TypeScript, Mo
 - Allure reports
 - Page Object Model
 - GitHub Actions quality workflow
+
+*Test execution demo*
+
+<p align="center"> <img src="assets/appium01.gif" width="350"/> </p>
+
+*Test Reporting showing test results*
+
+![Test Suite Run](assets/screenshot01.png)
 
 ## Project Structure
 
