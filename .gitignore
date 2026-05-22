@@ -1,0 +1,12 @@
+node_modules/
+.npm-cache/
+apps/**/*.apk
+apps/**/*.ipa
+apps/**/*.app
+allure-results/
+allure-report/
+logs/
+screenshots/
+.env
+.DS_Store
+npm-debug.log*
